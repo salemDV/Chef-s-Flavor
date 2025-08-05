@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066645551570",
+    "project_id": "chefs-flavor",
+    "storage_bucket": "chefs-flavor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066645551570:android:e2a0da8d43dd05cb5d300b",
+        "android_client_info": {
+          "package_name": "com.example.chefsflavor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3__54JTh2V_dqj1rw6KlDTPyfXkvKKnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
